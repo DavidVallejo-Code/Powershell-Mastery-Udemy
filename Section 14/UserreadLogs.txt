@@ -1,0 +1,14 @@
+User anonymous has read the contents of cool12-05-2025.txt on 32-05-YYYY
+User anonymous has read the contents of cool.txt on 34-05-YYYY
+User anonymous has read the contents of userreadlogs.txt on 34-05-YYYY
+User anonymous has read the contents of cool.txt on 12/05/2025 20:35:39
+User anonymous has read the contents of userreadlogs.txt on 12/05/2025 20:36:02
+User Dvallejo has read the contents of userreadlogs.txt on 12/05/2025 20:36:33
+User Dvallejo has read the contents of cool.txt on 12/05/2025 20:37:08
+User Dvallejo has read the contents of cool.txt on 12/05/2025 20:37:39
+User Dvallejo has read the contents of userreadlogs.txt on 12/05/2025 20:38:00
+User Dvallejo has read the contents of renamer app.ps1 on 12/05/2025 21:11:46
+User admin has read the contents of cool.txt on 12/06/2025 09:39:24
+User admin has read the contents of cool.txt on 12/06/2025 09:40:42
+User admin has read the contents of cool.txt on 12/07/2025 14:00:11
+User admin has read the contents of .\cool.txt on 12/07/2025 14:06:30

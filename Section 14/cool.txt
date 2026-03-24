@@ -1,0 +1,4 @@
+====Cool.txt=======
+=====This is the password file======
+password=userapp123
+password=thatcrap123

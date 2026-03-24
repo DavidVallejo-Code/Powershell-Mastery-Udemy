@@ -1,0 +1,1 @@
+﻿$cpu= (Get-CimInstance Win32_Processor 
